@@ -1,0 +1,11 @@
+depend/src/
+depend/ubuntu/
+depend/arm
+logs/
+*.onnx
+*.log
+.cache/
+.vscode/
+.github/
+test_images/
+build_ubuntu/
